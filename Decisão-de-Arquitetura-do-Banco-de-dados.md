@@ -2,7 +2,7 @@ O PostgreSQL foi selecionado como banco de dados para o sistema de controle de p
 
 1. Modelo Relacional
 
-* O PostgreSQL é um banco de dados relacional completo, capaz de lidar com relações complexas, como:
+O PostgreSQL é um banco de dados relacional completo, capaz de lidar com relações complexas, como:
 
 * Associação de pedidos a clientes identificados ou não.
 * Relacionamento de produtos com categorias fixas e combinações personalizadas de itens (por exemplo, lanche, acompanhamento e bebida).
