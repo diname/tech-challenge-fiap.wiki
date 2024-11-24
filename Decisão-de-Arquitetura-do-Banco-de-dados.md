@@ -17,6 +17,10 @@ Para consultas em que os dados não sofrem alterações frequentes, decidimos im
 Além disso, o Redis oferece alto desempenho para operações de leitura e escrita, sendo ideal para lidar com momentos de altos picos de acesso. Com isso, conseguimos não apenas otimizar o tempo de resposta das consultas, mas também liberar recursos do banco de dados para outras operações críticas, garantindo maior estabilidade e escalabilidade ao sistema.
 
 
+![image](https://github.com/user-attachments/assets/3ad3473c-ff7a-4fa5-94e3-6c4ca8c1b670)
+
+
+
 ## Documentação do Banco de Dados
 
 Este documento descreve a estrutura do banco de dados utilizado no projeto. Inclui a descrição de cada tabela, suas colunas e os relacionamentos entre elas.
