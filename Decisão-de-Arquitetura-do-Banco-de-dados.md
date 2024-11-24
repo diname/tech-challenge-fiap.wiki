@@ -5,6 +5,17 @@ O PostgreSQL é um banco de dados relacional completo, capaz de lidar com relaç
 * A integridade referencial, garantida por chaves primárias e estrangeiras, assegura que os relacionamentos entre essas entidades sejam consistentes e confiáveis.
 * Integridade transacional ACID, garantindo que as operações em múltiplas tabelas (como criação de pedidos e atualizações de status) sejam realizadas com consistência.
 
+* A escalabilidade horizontal e a replicação no PostgreSQL, embora não tão simples quanto em bancos NoSQL que utilizam shards, são altamente robustas e configuráveis. O PostgreSQL oferece replicação nativa e suporte a balanceamento de carga, permitindo lidar com picos de acesso sem comprometer o desempenho. É possível configurar replicação síncrona ou assíncrona, adotar a arquitetura master/slave e até mesmo separar operações de escrita e leitura, direcionando estas últimas para réplicas read-only. Essas opções oferecem uma grande flexibilidade para escalar o sistema de forma eficiente e com baixo esforço.
+
+* Ampla base de usuários e a documentação robusta facilitam o aprendizado, a solução de problemas e a implementação de boas práticas, garantindo a confiabilidade da solução.
+
+
+# Cache
+
+Para consultas em que os dados não sofrem alterações frequentes, decidimos implementar uma camada de cache distribuído utilizando Redis. Essa abordagem permite armazenar em memória os resultados de consultas recorrentes ou pesadas, reduzindo significativamente a carga sobre o banco de dados.
+
+Além disso, o Redis oferece alto desempenho para operações de leitura e escrita, sendo ideal para lidar com momentos de altos picos de acesso. Com isso, conseguimos não apenas otimizar o tempo de resposta das consultas, mas também liberar recursos do banco de dados para outras operações críticas, garantindo maior estabilidade e escalabilidade ao sistema.
+
 
 ## Documentação do Banco de Dados
 
