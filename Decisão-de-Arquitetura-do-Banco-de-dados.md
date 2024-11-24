@@ -2,10 +2,10 @@ O PostgreSQL foi selecionado como banco de dados para o sistema de controle de p
 
 O PostgreSQL é um banco de dados relacional completo, capaz de lidar com relações complexas, como:
 
-* A integridade referencial, garantida por chaves primárias e estrangeiras, assegura que os relacionamentos entre essas entidades sejam consistentes e confiáveis.
+* Integridade referencial, garantida por chaves primárias e estrangeiras, assegura que os relacionamentos entre essas entidades sejam consistentes e confiáveis.
 * Integridade transacional ACID, garantindo que as operações em múltiplas tabelas (como criação de pedidos e atualizações de status) sejam realizadas com consistência.
 
-* A escalabilidade horizontal e a replicação no PostgreSQL, embora não tão simples quanto em bancos NoSQL que utilizam shards, são altamente robustas e configuráveis. O PostgreSQL oferece replicação nativa e suporte a balanceamento de carga, permitindo lidar com picos de acesso sem comprometer o desempenho. É possível configurar replicação síncrona ou assíncrona, adotar a arquitetura master/slave e até mesmo separar operações de escrita e leitura, direcionando estas últimas para réplicas read-only. Essas opções oferecem uma grande flexibilidade para escalar o sistema de forma eficiente e com baixo esforço.
+* Escalabilidade horizontal e replicação, embora não tão simples quanto em bancos NoSQL que utilizam shards, O PostgreSQL oferece replicação nativa e suporte a balanceamento de carga, permitindo lidar com picos de acesso sem comprometer o desempenho. É possível configurar replicação síncrona ou assíncrona, adotar a arquitetura master/slave e até mesmo separar operações de escrita e leitura, direcionando estas últimas para réplicas read-only. Essas opções oferecem uma grande flexibilidade para escalar o sistema de forma eficiente e com baixo esforço.
 
 * Ampla base de usuários e a documentação robusta facilitam o aprendizado, a solução de problemas e a implementação de boas práticas, garantindo a confiabilidade da solução.
 
