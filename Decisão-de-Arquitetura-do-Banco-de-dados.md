@@ -2,9 +2,6 @@ O PostgreSQL foi selecionado como banco de dados para o sistema de controle de p
 
 O PostgreSQL é um banco de dados relacional completo, capaz de lidar com relações complexas, como:
 
-* Associação de pedidos a clientes identificados ou não.
-* Relacionamento de produtos com categorias fixas e combinações personalizadas de itens (por exemplo, lanche, acompanhamento e bebida).
-* Histórico de pedidos vinculados a informações de progresso e status (Recebido, Em preparação, Pronto, Finalizado).
 * A integridade referencial, garantida por chaves primárias e estrangeiras, assegura que os relacionamentos entre essas entidades sejam consistentes e confiáveis.
 * Integridade transacional ACID, garantindo que as operações em múltiplas tabelas (como criação de pedidos e atualizações de status) sejam realizadas com consistência.
 
